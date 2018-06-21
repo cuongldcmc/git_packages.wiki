@@ -1,9 +1,5 @@
 Welcome to the git_packages wiki!
-# This shell script created by Luyentm-TSDV
-# Input : List of package need to Investigation License
-# Output : Tree folder of input list package, with some file have License information
-# This file apply for branch Ashitaka, if you want to apply for Baron
-# Please change logic to detected exist branch Baron or not.
+
 
 ####################################################################################
 # GLOBAL VARIABLES
@@ -73,7 +69,7 @@ clone_package(){
 		xcounter=`expr $xcounter + 1`
 		echo "$xcounter.[$package_name]" >> _LOG
 		echo "---Cloning $package_name" >> _LOG
-		git clone git://10.116.41.86/skelios/$package_name.git &> /dev/null
+		git clone git:xxx/$package_name.git &> /dev/null
 		# check clone successful or not
 		if [[ "`ls | grep -w $package_name`" == "" ]]; then
 			echo "===ERROR : Can not clone this : [$CURRENT_DIR] - [$package_name] - $xcounter" >> _LOG
